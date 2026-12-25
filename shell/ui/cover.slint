@@ -1,0 +1,127 @@
+import { Theme } from "theme.slint";
+import { Icons } from "icons.slint";
+import { Icon } from "components.slint";
+import { Sys, Shell, Audio, Phone, Clock, Cover, NotifItem } from "data.slint";
+
+component Round inherits Rectangle {
+    in property <string> icon;
+    in property <bool> on: false;
+    in property <length> d: 88px;
+    in property <color> fill: root.on ? Theme.primary : Theme.container-high;
+    in property <color> tint: root.on ? Theme.on-primary : Theme.on-surface;
+    callback clicked();
+    width: root.d; height: root.d;
+    border-radius: ta.pressed ? root.d * 0.32 : root.d / 2;
+    background: root.fill;
+    animate border-radius, background { duration: Theme.fast; easing: Theme.ease; }
+    Icon { d: root.icon; size: root.d * 0.44; tint: root.tint; }
+    ta := TouchArea {
+        pointer-event(ev) => { if (ev.kind == PointerEventKind.down) { Shell.haptic(); } }
+        clicked => { root.clicked(); }
+    }
+}
+
+// The closed phone's own page, drawn for 260 points on the short side: the
+// time, notifications, music and three switches, one swipe apart. A call
+// takes the whole of it
+export component CoverMini inherits Rectangle {
+    background: black;
+    clip: true;
+    property <int> pages: 4;
+    property <length> drag: 0px;
+
+    // under everything: a swipe that starts on a button still belongs to it
+    swipe := TouchArea {
+        moved => { root.drag = self.mouse-x - self.pressed-x; }
+        pointer-event(ev) => {
+            if (ev.kind == PointerEventKind.up || ev.kind == PointerEventKind.cancel) {
+                if (root.drag < -48px) { Cover.page = min(Cover.page + 1, root.pages - 1); }
+                if (root.drag > 48px) { Cover.page = max(Cover.page - 1, 0); }
+                root.drag = 0px;
+            }
+        }
+    }
+
+    if !Phone.in-call && !Phone.incoming: Rectangle {
+        x: -Cover.page * root.width + root.drag;
+        width: root.width * root.pages;
+        animate x { duration: swipe.pressed ? 0ms : Theme.slow; easing: Theme.ease; }
+
+        // time
+        Rectangle {
+            x: 0; width: root.width;
+            Text { x: 28px; y: 22px; text: Sys.time; color: Theme.primary; font-family: Theme.display; font-size: 112px; font-weight: 500; }
+            Text { x: 32px; y: 152px; width: root.width - 64px; overflow: elide; text: Sys.date; color: Theme.on-surface; font-family: Theme.body; font-size: 26px; }
+            HorizontalLayout {
+                x: 32px; y: 194px; height: 36px; spacing: 14px; alignment: start;
+                Icon { y: 4px; d: Sys.charging ? Icons.bolt-f : Icons.battery-f; size: 28px; tint: !Sys.charging && Sys.battery <= Sys.low-warn ? Theme.error : Theme.on-surface-variant; }
+                Text { text: Sys.battery + "%"; vertical-alignment: center; color: Theme.on-surface-variant; font-family: Theme.body; font-size: 24px; }
+                for g[i] in Sys.notif-icons: Rectangle {
+                    width: i < 6 ? 28px : 0px; visible: i < 6;
+                    Icon { d: g; size: 26px; tint: Theme.on-surface-variant; }
+                }
+            }
+        }
+
+        // notifications, their text only where the lock screen may show it
+        Rectangle {
+            x: root.width; width: root.width;
+            if Sys.notifications.length == 0: Text { text: @tr("No notifications"); color: Theme.on-surface-variant; font-family: Theme.body; font-size: 28px; }
+            for n[i] in Sys.notifications: Rectangle {
+                visible: i < 3;
+                x: 16px; y: 12px + i * 76px; width: root.width - 32px; height: 68px;
+                border-radius: 24px; background: Theme.container;
+                Icon { x: 18px; y: 20px; d: n.glyph; size: 28px; tint: Theme.primary; }
+                Text { x: 62px; y: 6px; width: parent.width - 160px; text: n.app; overflow: elide; color: Theme.on-surface-variant; font-family: Theme.body; font-size: 18px; }
+                Text { x: parent.width - 98px; y: 6px; width: 80px; text: n.time; horizontal-alignment: right; color: Theme.on-surface-variant; font-family: Theme.body; font-size: 18px; }
+                Text { x: 62px; y: 30px; width: parent.width - 80px; text: Sys.lock-notifs ? n.text : @tr("Open the phone to read it"); overflow: elide; color: Theme.on-surface; font-family: Theme.body; font-size: 23px; }
+            }
+        }
+
+        // music
+        Rectangle {
+            x: root.width * 2; width: root.width;
+            Text { x: 28px; y: 20px; width: root.width - 56px; overflow: elide; horizontal-alignment: center; text: Audio.active ? Audio.title : @tr("Nothing playing"); color: Theme.on-surface; font-family: Theme.display; font-size: 30px; font-weight: 500; }
+            Text { x: 28px; y: 60px; width: root.width - 56px; overflow: elide; horizontal-alignment: center; text: Audio.active ? Audio.sub : ""; color: Theme.on-surface-variant; font-family: Theme.body; font-size: 22px; }
+            if Audio.active: HorizontalLayout {
+                y: 112px; height: 104px; width: root.width; alignment: center; spacing: 28px;
+                Rectangle { width: 88px; Round { icon: Icons.prev-f; clicked => { Audio.prev(); } } }
+                Rectangle { width: 104px; Round { d: 104px; on: true; icon: Audio.playing ? Icons.pause-f : Icons.play-f; clicked => { Audio.toggle(); } } }
+                Rectangle { width: 88px; Round { icon: Icons.next-f; clicked => { Audio.next(); } } }
+            }
+        }
+
+        // switches, and the way to the whole interface
+        Rectangle {
+            x: root.width * 3; width: root.width;
+            HorizontalLayout {
+                width: root.width; y: 60px; height: 104px; alignment: center; spacing: 22px;
+                Rectangle { width: 96px; Round { d: 96px; icon: Icons.torch-f; on: Sys.torch-on; clicked => { Sys.toggle("torcia"); } } }
+                Rectangle { width: 96px; Round { d: 96px; icon: Sys.ringer == 0 ? Icons.bell-f : Icons.bell-off-f; on: Sys.ringer == 0; clicked => { Sys.set-ringer(Sys.ringer == 0 ? 2 : 0); } } }
+                Rectangle { width: 96px; Round { d: 96px; icon: Icons.wifi-f; on: Sys.wifi-connected; clicked => { Sys.toggle("wifi"); } } }
+                Rectangle { width: 96px; Round { d: 96px; icon: Icons.phone-device-f; clicked => { Cover.open-full(); } } }
+            }
+        }
+    }
+
+    // which page this is
+    if !Phone.in-call && !Phone.incoming: HorizontalLayout {
+        y: root.height - 16px; height: 8px; width: root.width; alignment: center; spacing: 8px;
+        for i in root.pages: Rectangle {
+            width: Cover.page == i ? 24px : 8px; border-radius: 4px;
+            background: Cover.page == i ? Theme.primary : Theme.outline-variant;
+            animate width { duration: Theme.fast; }
+        }
+    }
+
+    if Phone.in-call || Phone.incoming: Rectangle {
+        background: Theme.surface;
+        Text { x: 24px; y: 22px; width: root.width - 48px; horizontal-alignment: center; overflow: elide; text: Phone.call-name != "" ? Phone.call-name : Phone.call-number; color: Theme.on-surface; font-family: Theme.display; font-size: 38px; font-weight: 500; }
+        Text { x: 24px; y: 72px; width: root.width - 48px; horizontal-alignment: center; overflow: elide; text: Phone.incoming ? Phone.call-state : Phone.call-time; color: Theme.on-surface-variant; font-family: Theme.body; font-size: 24px; }
+        HorizontalLayout {
+            y: 122px; height: 108px; width: root.width; alignment: center; spacing: 72px;
+            Rectangle { width: 108px; Round { d: 108px; icon: Icons.phone-f; fill: Theme.error; tint: Theme.on-error; transform-rotation: 135deg; clicked => { Phone.hangup(); } } }
+            if Phone.incoming: Rectangle { width: 108px; Round { d: 108px; icon: Icons.phone-f; fill: #2e7d32; tint: white; clicked => { Phone.answer(); } } }
+        }
+    }
+}

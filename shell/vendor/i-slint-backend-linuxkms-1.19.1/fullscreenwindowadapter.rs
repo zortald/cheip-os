@@ -29,6 +29,11 @@ pub trait FullscreenRenderer {
         Ok(())
     }
     fn size(&self) -> PhysicalWindowSize;
+    /// Cheip OS: draw on the phone's second panel or its main one; true when
+    /// that changed the panel
+    fn select_panel(&self, _second: bool) -> bool {
+        false
+    }
 }
 
 pub struct FullscreenWindowAdapter {
@@ -151,7 +156,11 @@ impl FullscreenWindowAdapter {
         self.deferred.set(false);
         if self.redraw_requested.replace(false) {
             let rotation = self.current_rotation();
-            if rotation != self.drawn_rotation.replace(rotation) {
+            let moved = self.renderer.select_panel(crate::display::second_active());
+            if moved && let Some(scale_factor) = crate::display::runtime_scale() {
+                self.window.dispatch_event(WindowEvent::ScaleFactorChanged { scale_factor });
+            }
+            if rotation != self.drawn_rotation.replace(rotation) || moved {
                 let size = self.size().to_logical(self.window.scale_factor());
                 self.window.dispatch_event(WindowEvent::Resized { size });
             }

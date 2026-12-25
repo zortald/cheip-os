@@ -18,6 +18,7 @@ pub mod ics;
 pub mod controller;
 pub mod ctl_cal;
 pub mod ctl_comm;
+pub mod ctl_cover;
 pub mod ctl_files;
 pub mod ctl_settings;
 pub mod ctl_web;

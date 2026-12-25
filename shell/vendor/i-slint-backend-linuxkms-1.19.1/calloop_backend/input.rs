@@ -274,6 +274,15 @@ impl<'a> calloop::EventSource for LibInputHandler<'a> {
         };
 
         for event in &mut self.libinput {
+            // Cheip OS: with two panels, only the touch of the one in use counts.
+            // The second one's touch names its output (udev WL_OUTPUT)
+            if matches!(event, input::Event::Touch(_)) && crate::display::second_panel().is_some() {
+                use input::event::EventTrait;
+                let second = event.device().output_name().is_some();
+                if second != crate::display::second_active() {
+                    continue;
+                }
+            }
             // Cheip OS: frame pacing goes to the full rate on any input
             if matches!(event, input::Event::Touch(_) | input::Event::Pointer(_) | input::Event::Keyboard(_)) {
                 crate::display::note_input();

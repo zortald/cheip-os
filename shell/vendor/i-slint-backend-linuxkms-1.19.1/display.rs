@@ -100,6 +100,40 @@ impl TryFrom<&str> for RenderingRotation {
     }
 }
 
+/// Cheip OS: a phone with a second panel of its own (the cover of a foldable).
+/// The shell picks the panel; the renderer moves there with its GPU context,
+/// so nothing on screen is lost
+static SECOND_ACTIVE: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+static SECOND_SIZE: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+/// f32 bits of the scale the shell wants on the panel in use, 0 = as it is
+static RUNTIME_SCALE: std::sync::atomic::AtomicU32 = std::sync::atomic::AtomicU32::new(0);
+
+/// Pixels of the second panel, None when the phone has one screen
+pub fn second_panel() -> Option<(u32, u32)> {
+    let v = SECOND_SIZE.load(std::sync::atomic::Ordering::Relaxed);
+    (v != 0).then_some(((v >> 32) as u32, v as u32))
+}
+
+pub(crate) fn set_second_panel(w: u32, h: u32) {
+    SECOND_SIZE.store(((w as u64) << 32) | h as u64, std::sync::atomic::Ordering::Relaxed);
+}
+
+/// Draw on the second panel (true) or the main one, with this scale; takes
+/// effect at the next redraw
+pub fn use_second_panel(on: bool, scale: f32) {
+    RUNTIME_SCALE.store(scale.to_bits(), std::sync::atomic::Ordering::Relaxed);
+    SECOND_ACTIVE.store(on, std::sync::atomic::Ordering::Relaxed);
+}
+
+pub(crate) fn second_active() -> bool {
+    SECOND_ACTIVE.load(std::sync::atomic::Ordering::Relaxed)
+}
+
+pub(crate) fn runtime_scale() -> Option<f32> {
+    let v = f32::from_bits(RUNTIME_SCALE.load(std::sync::atomic::Ordering::Relaxed));
+    (v > 0.0).then_some(v)
+}
+
 /// Cheip OS: rotation changed at runtime by the shell (auto-rotate).
 /// 255 = not set, use SLINT_KMS_ROTATION
 static RUNTIME_ROTATION: std::sync::atomic::AtomicU8 = std::sync::atomic::AtomicU8::new(255);

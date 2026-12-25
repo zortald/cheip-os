@@ -793,6 +793,9 @@ pub fn take_screenshot(ui: &AppWindow) {
 }
 
 pub fn on_key(k: crate::keys::Key) {
+    if k == crate::keys::Key::Power && crate::ctl_cover::power_to_mini() {
+        return;
+    }
     let (Some(ui), Some(st)) = (ui_handle(), shared()) else { return };
     let mut s = st.borrow_mut();
     match k {

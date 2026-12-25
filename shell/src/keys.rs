@@ -131,6 +131,33 @@ pub fn listen<F: Fn(Key) + Send + Sync + Clone + 'static>(on_key: F) {
     touch_activity();
     let (mut home, mut back) = (false, false);
     for mut dev in enumerate() {
+        // a foldable's hinge: a new state counts once it has held for 300 ms
+        if let Some(now) = dev.lid() {
+            let _ = std::thread::Builder::new().name("lid".into()).spawn(move || {
+                static SEQ: std::sync::atomic::AtomicU32 = std::sync::atomic::AtomicU32::new(0);
+                use std::sync::atomic::Ordering::SeqCst;
+                let tell = |closed: bool, wait: u64| {
+                    let id = SEQ.fetch_add(1, SeqCst) + 1;
+                    std::thread::spawn(move || {
+                        std::thread::sleep(std::time::Duration::from_millis(wait));
+                        if SEQ.load(SeqCst) == id {
+                            let _ = slint::invoke_from_event_loop(move || crate::ctl_cover::on_lid(closed));
+                        }
+                    });
+                };
+                if now {
+                    tell(true, 1500);
+                }
+                while let Ok(events) = dev.read_events() {
+                    for ev in events {
+                        if ev.kind == crate::evdev_lite::EV_SW && ev.code == crate::evdev_lite::SW_LID {
+                            tell(ev.value != 0, 300);
+                        }
+                    }
+                }
+            });
+            continue;
+        }
         // a keyboard's Home is a text key, not the phone's
         if !dev.has_key(KEY_A) {
             home |= dev.has_key(KEY_HOME) || dev.has_key(KEY_HOMEPAGE);

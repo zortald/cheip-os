@@ -1,7 +1,7 @@
 import { ListView } from "std-widgets.slint";
 import { Theme } from "theme.slint";
 import { Kbd } from "keyboard.slint";
-import { Sys, Settings, Phone, Shell, Style, SRow, Swatch, Setup, StorageRow } from "data.slint";
+import { Sys, Settings, Phone, Shell, Style, SRow, Swatch, Setup, StorageRow, Cover } from "data.slint";
 import { Icon, Icons, Shapes, StatusBar, RoundButton, PillButton, Card, Title, ListRow, Field, Switch, Slider, Segmented, AppIcon, CheipLoader } from "components.slint";
 import { LockAuth } from "screens.slint";
 
@@ -585,6 +585,13 @@ export component SettingsApp inherits Rectangle {
             first: i == 0; last: i == 5;
             label: r; on: Sys.screen-timeout == i;
             clicked => { Sys.set-screen-timeout(i); }
+        }
+        // a foldable's second screen
+        if Cover.available: Header { text: @tr("Outer screen"); }
+        for r[i] in Cover.available ? [@tr("Mini"), @tr("Full"), @tr("Off")] : []: RadioRow {
+            first: i == 0; last: i == 2;
+            label: r; on: Cover.mode == i;
+            clicked => { Cover.set-mode(i); }
         }
         Header { text: @tr("Frame rate"); }
         // Dynamic: the panel's full rate while touched, 30 fps when idle

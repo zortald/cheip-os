@@ -679,8 +679,19 @@ pub fn has_backlight() -> bool {
     backlight_dir().is_some()
 }
 
+static SECOND_BACKLIGHT: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+
+/// A foldable closed: brightness and screen power go to the outer panel's
+/// backlight, the second one in the display controller's order
+pub fn use_second_backlight(on: bool) {
+    SECOND_BACKLIGHT.store(on, std::sync::atomic::Ordering::Relaxed);
+}
+
 fn backlight_dir() -> Option<PathBuf> {
-    class_dirs("backlight").into_iter().next()
+    let mut dirs = class_dirs("backlight");
+    dirs.sort();
+    let second = SECOND_BACKLIGHT.load(std::sync::atomic::Ordering::Relaxed) && dirs.len() > 1;
+    dirs.into_iter().nth(second as usize)
 }
 
 pub fn brightness() -> Option<f32> {

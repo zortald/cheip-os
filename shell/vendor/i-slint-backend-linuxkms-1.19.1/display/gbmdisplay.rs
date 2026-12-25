@@ -10,16 +10,29 @@ use crate::drmoutput::{DrmOutput, OwnedFramebufferHandle, SharedFd};
 pub struct GbmDisplay {
     pub drm_output: DrmOutput,
     gbm_surface: gbm::Surface<OwnedFramebufferHandle>,
-    gbm_device: gbm::Device<SharedFd>,
+    gbm_device: std::rc::Rc<gbm::Device<SharedFd>>,
     surface_format: drm::buffer::DrmFourcc,
     display_takes_modifiers: bool,
 }
 
 impl GbmDisplay {
     pub fn new(drm_output: DrmOutput) -> Result<GbmDisplay, PlatformError> {
-        //eprintln!("mode {}/{}", width, height);
+        let gbm_device = std::rc::Rc::new(drm_output.create_gbm_device()?);
+        Self::with_device(drm_output, gbm_device)
+    }
 
-        let gbm_device = drm_output.create_gbm_device()?;
+    /// Cheip OS: the second panel on the same device, so one GL context draws both
+    pub fn second(&self) -> Option<GbmDisplay> {
+        let output = self.drm_output.second()?;
+        Self::with_device(output, self.gbm_device.clone())
+            .map_err(|e| eprintln!("Second panel left out: {e}"))
+            .ok()
+    }
+
+    fn with_device(
+        drm_output: DrmOutput,
+        gbm_device: std::rc::Rc<gbm::Device<SharedFd>>,
+    ) -> Result<GbmDisplay, PlatformError> {
 
         let surface_format = gbm::Format::Xrgb8888;
 

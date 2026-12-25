@@ -7,7 +7,7 @@ msgstr ""
 msgid "Version "
 msgstr "Версия "
 
-#: shell/ui/appopts.slint:90 shell/ui/files.slint:738 shell/ui/screens.slint:2363
+#: shell/ui/appopts.slint:90 shell/ui/files.slint:738 shell/ui/screens.slint:2366
 msgid "Install"
 msgstr "Установить"
 
@@ -290,7 +290,7 @@ msgstr "Поиск или адрес"
 msgid "Browse the web"
 msgstr "Открыть страницу"
 
-#: shell/ui/browser.slint:125 shell/src/ctl_settings.rs:785
+#: shell/ui/browser.slint:125 shell/src/ctl_settings.rs:786
 msgid "Shortcuts"
 msgstr "Ярлыки"
 
@@ -326,7 +326,7 @@ msgstr "Будильников нет"
 msgid "Add a city"
 msgstr "Добавить город"
 
-#: shell/ui/clock.slint:448 shell/ui/setup.slint:111 shell/src/ctl_settings.rs:899
+#: shell/ui/clock.slint:448 shell/ui/setup.slint:111 shell/src/ctl_settings.rs:900
 msgid "Time zone"
 msgstr "Часовой пояс"
 
@@ -346,7 +346,7 @@ msgstr "Города с таким именем нет"
 msgid "Clock"
 msgstr "Часы"
 
-#: shell/ui/clock.slint:491 shell/ui/clock.slint:517 shell/ui/screens.slint:2312
+#: shell/ui/clock.slint:491 shell/ui/clock.slint:517 shell/ui/screens.slint:2315
 msgid "Timer"
 msgstr "Таймер"
 
@@ -361,6 +361,18 @@ msgstr "Стоп"
 #: shell/ui/clock.slint:557
 msgid "Snooze"
 msgstr "Отложить"
+
+#: shell/ui/cover.slint:69 shell/ui/screens.slint:2302
+msgid "No notifications"
+msgstr "Уведомлений нет"
+
+#: shell/ui/cover.slint:77
+msgid "Open the phone to read it"
+msgstr "Откройте телефон, чтобы прочитать"
+
+#: shell/ui/cover.slint:84 shell/ui/screens.slint:568 shell/ui/screens.slint:712
+msgid "Nothing playing"
+msgstr "Ничего не играет"
 
 #: shell/ui/data.slint:560
 msgid "Home"
@@ -378,11 +390,11 @@ msgstr ""
 msgid "Mobile"
 msgstr ""
 
-#: shell/ui/data.slint:954 shell/ui/files.slint:142 apps/code/ui/app.slint:282
+#: shell/ui/data.slint:966 shell/ui/files.slint:142 apps/code/ui/app.slint:282
 msgid "Files"
 msgstr "Файлы"
 
-#: shell/ui/data.slint:1085 shell/ui/settings.slint:316 shell/ui/webchrome.slint:277
+#: shell/ui/data.slint:1097 shell/ui/settings.slint:316 shell/ui/webchrome.slint:277
 msgid "Settings"
 msgstr "Настройки"
 
@@ -454,7 +466,7 @@ msgstr "Держите, чтобы выйти"
 msgid "Tap for the night clock, hold to leave"
 msgstr "Нажмите для ночных часов, держите, чтобы выйти"
 
-#: shell/ui/files.slint:87 shell/ui/phone.slint:476 shell/ui/settings.slint:1173
+#: shell/ui/files.slint:87 shell/ui/phone.slint:476 shell/ui/settings.slint:1180
 msgid "Name"
 msgstr "Имя"
 
@@ -558,7 +570,7 @@ msgstr "Новая папка"
 msgid "No preview for this file type"
 msgstr "Для такого файла предпросмотра нет"
 
-#: shell/ui/files.slint:735 shell/ui/settings.slint:859 shell/ui/store.slint:35
+#: shell/ui/files.slint:735 shell/ui/settings.slint:866 shell/ui/store.slint:35
 msgid "Open"
 msgstr "Открыть"
 
@@ -566,7 +578,7 @@ msgstr "Открыть"
 msgid "Updating…"
 msgstr "Обновляю…"
 
-#: shell/ui/files.slint:738 shell/src/controller.rs:2771
+#: shell/ui/files.slint:738 shell/src/controller.rs:2774
 msgid "Installing…"
 msgstr "Устанавливаю…"
 
@@ -794,79 +806,79 @@ msgstr "      Переместить в"
 msgid "Sign out of "
 msgstr "Выйти из "
 
-#: shell/ui/main.slint:45
+#: shell/ui/main.slint:46
 msgid "Log"
 msgstr "Журнал"
 
-#: shell/ui/main.slint:46
+#: shell/ui/main.slint:47
 msgid "What the tablet is doing, updated every few seconds"
 msgstr "Чем tablet занят, обновляется каждые несколько секунд"
 
-#: shell/ui/main.slint:46
+#: shell/ui/main.slint:47
 msgid "What the phone is doing, updated every few seconds"
 msgstr "Чем phone занят, обновляется каждые несколько секунд"
 
-#: shell/ui/main.slint:124 shell/ui/settings.slint:392 shell/ui/splash.slint:74
+#: shell/ui/main.slint:125 shell/ui/settings.slint:392 shell/ui/splash.slint:74
 msgid "Cheip OS"
 msgstr "Cheip OS"
 
-#: shell/ui/main.slint:774
+#: shell/ui/main.slint:775
 msgid "Write an answer"
 msgstr "Напишите ответ"
 
-#: shell/ui/main.slint:984
+#: shell/ui/main.slint:985
 msgid "Power off"
 msgstr "Выключить"
 
-#: shell/ui/main.slint:985 shell/ui/screens.slint:2363
+#: shell/ui/main.slint:986 shell/ui/screens.slint:2366
 msgid "Restart"
 msgstr "Перезапустить"
 
-#: shell/ui/main.slint:986
+#: shell/ui/main.slint:987
 msgid "Lock"
 msgstr "Заблокировать"
 
-#: shell/ui/main.slint:987
+#: shell/ui/main.slint:988
 msgid "Screenshot"
 msgstr "Снимок экрана"
 
-#: shell/ui/main.slint:1014
+#: shell/ui/main.slint:1015
 msgid "Restarting"
 msgstr "Перезапускаю"
 
-#: shell/ui/main.slint:1014
+#: shell/ui/main.slint:1015
 msgid "Powering off"
 msgstr "Выключаю"
 
-#: shell/ui/main.slint:1033 shell/ui/screens.slint:2353 shell/ui/settings.slint:368
+#: shell/ui/main.slint:1034 shell/ui/screens.slint:2356 shell/ui/settings.slint:368
 msgid "Cheip OS "
 msgstr "Cheip OS "
 
-#: shell/ui/main.slint:1033
+#: shell/ui/main.slint:1034
 msgid " is ready"
 msgstr " готова"
 
-#: shell/ui/main.slint:1038
+#: shell/ui/main.slint:1039
 msgid "Restart the tablet to finish the update. Your apps and data stay as they are."
 msgstr "Перезапустите tablet, чтобы закончить обновление. Приложения и данные останутся как есть."
 
-#: shell/ui/main.slint:1038
+#: shell/ui/main.slint:1039
 msgid "Restart the phone to finish the update. Your apps and data stay as they are."
 msgstr "Перезапустите phone, чтобы закончить обновление. Приложения и данные останутся как есть."
 
-#: shell/ui/main.slint:1043
+#: shell/ui/main.slint:1044
 msgid "Later"
 msgstr "Позже"
 
-#: shell/ui/main.slint:1044 shell/ui/settings.slint:824
+#: shell/ui/main.slint:1045 shell/ui/settings.slint:831
 msgid "Restart now"
 msgstr "Перезапустить сейчас"
 
-#: shell/ui/main.slint:1066 shell/ui/screens.slint:964
+#: shell/ui/main.slint:1067 shell/ui/screens.slint:964
 msgid "Charging · "
 msgstr "Зарядка · "
 
-#: shell/ui/main.slint:1066 shell/ui/screens.slint:703 shell/ui/screens.slint:964
+#: shell/ui/main.slint:1067 shell/ui/screens.slint:703 shell/ui/screens.slint:964
 msgid "Charging"
 msgstr "Зарядка"
 
@@ -1314,10 +1326,6 @@ msgstr "Проведите вверх для разблокировки"
 msgid "No events"
 msgstr "Событий нет"
 
-#: shell/ui/screens.slint:568 shell/ui/screens.slint:712
-msgid "Nothing playing"
-msgstr "Ничего не играет"
-
 #: shell/ui/screens.slint:569
 msgid "of "
 msgstr "из "
@@ -1502,11 +1510,11 @@ msgstr "Добавить в док"
 msgid "Remove from dock"
 msgstr "Убрать из дока"
 
-#: shell/ui/screens.slint:1794 shell/ui/settings.slint:845
+#: shell/ui/screens.slint:1794 shell/ui/settings.slint:852
 msgid "App info"
 msgstr "О приложении"
 
-#: shell/ui/screens.slint:1798 shell/ui/screens.slint:1836 shell/ui/settings.slint:860
+#: shell/ui/screens.slint:1798 shell/ui/screens.slint:1836 shell/ui/settings.slint:867
 msgid "Uninstall"
 msgstr "Удалить"
 
@@ -1534,7 +1542,7 @@ msgstr "Держите приложение и вытяните его"
 msgid "On"
 msgstr "Вкл"
 
-#: shell/ui/screens.slint:2008 shell/src/calendar.rs shell/src/ctl_settings.rs:345
+#: shell/ui/screens.slint:2008 shell/ui/settings.slint:591 shell/src/calendar.rs
 msgid "Off"
 msgstr "Выкл"
 
@@ -1558,59 +1566,55 @@ msgstr "Добавить плитки"
 msgid "Every tile is in use"
 msgstr "Все плитки уже на месте"
 
-#: shell/ui/screens.slint:2299
-msgid "No notifications"
-msgstr "Уведомлений нет"
-
-#: shell/ui/screens.slint:2299 shell/ui/settings.slint:354 shell/src/ctl_settings.rs:788
+#: shell/ui/screens.slint:2302 shell/ui/settings.slint:354 shell/src/ctl_settings.rs:789
 msgid "Notifications"
 msgstr "Уведомления"
 
-#: shell/ui/screens.slint:2302 shell/ui/screens.slint:2738
+#: shell/ui/screens.slint:2305 shell/ui/screens.slint:2741
 msgid "Clear all"
 msgstr "Очистить всё"
 
-#: shell/ui/screens.slint:2312
+#: shell/ui/screens.slint:2315
 msgid "Timer paused"
 msgstr "Таймер на паузе"
 
-#: shell/ui/screens.slint:2325
+#: shell/ui/screens.slint:2328
 msgid "Stopwatch  "
 msgstr "Секундомер  "
 
-#: shell/ui/screens.slint:2330
+#: shell/ui/screens.slint:2333
 msgid "Next alarm  "
 msgstr "Ближайший будильник  "
 
-#: shell/ui/screens.slint:2363
+#: shell/ui/screens.slint:2366
 msgid "Check"
 msgstr "Проверить"
 
-#: shell/ui/screens.slint:2472 shell/ui/screens.slint:2732
+#: shell/ui/screens.slint:2475 shell/ui/screens.slint:2735
 msgid " MB"
 msgstr " МБ"
 
-#: shell/ui/screens.slint:2472
+#: shell/ui/screens.slint:2475
 msgid "Killed"
 msgstr "Закрыто"
 
-#: shell/ui/screens.slint:2472
+#: shell/ui/screens.slint:2475
 msgid "Built in"
 msgstr "Встроено"
 
-#: shell/ui/screens.slint:2668
+#: shell/ui/screens.slint:2671
 msgid "No recent apps"
 msgstr "Недавних приложений нет"
 
-#: shell/ui/screens.slint:2685
+#: shell/ui/screens.slint:2688
 msgid " MB freed"
 msgstr " МБ освобождено"
 
-#: shell/ui/screens.slint:2685
+#: shell/ui/screens.slint:2688
 msgid " MB used"
 msgstr " МБ занято"
 
-#: shell/ui/screens.slint:2732
+#: shell/ui/screens.slint:2735
 msgid "Swap "
 msgstr "Подкачка "
 
@@ -1698,7 +1702,7 @@ msgstr "Экран и касания"
 msgid "Brightness, navigation, screen timeout"
 msgstr "Яркость, навигация, время до гашения"
 
-#: shell/ui/settings.slint:360 shell/ui/settings.slint:893
+#: shell/ui/settings.slint:360 shell/ui/settings.slint:900
 msgid "Wallpaper & home"
 msgstr "Обои и главный экран"
 
@@ -1706,11 +1710,11 @@ msgstr "Обои и главный экран"
 msgid "Style, app names, widget, icons"
 msgstr "Стиль, подписи, виджет, значки"
 
-#: shell/ui/settings.slint:361 shell/src/ctl_settings.rs:770
+#: shell/ui/settings.slint:361 shell/src/ctl_settings.rs:771
 msgid "Accessibility"
 msgstr "Специальные возможности"
 
-#: shell/ui/settings.slint:361 shell/src/ctl_settings.rs:771
+#: shell/ui/settings.slint:361 shell/src/ctl_settings.rs:772
 msgid "Remove animations"
 msgstr "Убрать анимацию"
 
@@ -1730,35 +1734,35 @@ msgstr "Местоположение"
 msgid "GPS"
 msgstr "GPS"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:755 shell/ui/settings.slint:761
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:762 shell/ui/settings.slint:768
 msgid "Android apps"
 msgstr "Приложения Android"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Downloading"
 msgstr "Скачиваю"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Setting up"
 msgstr "Настраиваю"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Starting"
 msgstr "Запускаю"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Running"
 msgstr "Работает"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Suspended"
 msgstr "Приостановлено"
 
-#: shell/ui/settings.slint:366 shell/ui/settings.slint:773
+#: shell/ui/settings.slint:366 shell/ui/settings.slint:780
 msgid "Not set up"
 msgstr "Не настроено"
 
-#: shell/ui/settings.slint:367 shell/src/calendar.rs shell/src/ctl_settings.rs:930
+#: shell/ui/settings.slint:367 shell/src/calendar.rs shell/src/ctl_settings.rs:931
 msgid "System"
 msgstr "Система"
 
@@ -1766,7 +1770,7 @@ msgstr "Система"
 msgid "Languages, time, reset"
 msgstr "Языки, время, сброс"
 
-#: shell/ui/settings.slint:368 shell/ui/settings.slint:808 shell/src/ctl_settings.rs:804
+#: shell/ui/settings.slint:368 shell/ui/settings.slint:815 shell/src/ctl_settings.rs:805
 msgid "System update"
 msgstr "Обновление системы"
 
@@ -1778,7 +1782,7 @@ msgstr "Доступно обновление: "
 msgid "About tablet"
 msgstr ""
 
-#: shell/ui/settings.slint:369 shell/src/ctl_settings.rs:920 shell/src/system.rs:1721
+#: shell/ui/settings.slint:369 shell/src/ctl_settings.rs:921 shell/src/system.rs:1732
 msgid "About phone"
 msgstr "О телефоне"
 
@@ -1938,7 +1942,7 @@ msgstr "Отклик на касание"
 msgid "A light buzz on buttons and switches"
 msgstr "Лёгкая отдача на кнопках и переключателях"
 
-#: shell/ui/settings.slint:544 shell/src/ctl_settings.rs:802
+#: shell/ui/settings.slint:544 shell/src/ctl_settings.rs:803
 msgid "Keyboard"
 msgstr "Клавиатура"
 
@@ -2014,23 +2018,23 @@ msgstr "Настройки ночного света"
 msgid "Intensity and schedule"
 msgstr "Насыщенность и расписание"
 
-#: shell/ui/settings.slint:570 shell/src/ctl_settings.rs:746 shell/src/ctl_settings.rs:878
+#: shell/ui/settings.slint:570 shell/src/ctl_settings.rs:746 shell/src/ctl_settings.rs:879
 msgid "System navigation"
 msgstr "Навигация"
 
-#: shell/ui/settings.slint:571 shell/src/ctl_settings.rs:879
+#: shell/ui/settings.slint:571 shell/src/ctl_settings.rs:880
 msgid "3-button navigation"
 msgstr "Три кнопки"
 
-#: shell/ui/settings.slint:572 shell/src/ctl_settings.rs:880
+#: shell/ui/settings.slint:572 shell/src/ctl_settings.rs:881
 msgid "Gesture navigation"
 msgstr "Жесты"
 
-#: shell/ui/settings.slint:574 shell/src/ctl_settings.rs:884
+#: shell/ui/settings.slint:574 shell/src/ctl_settings.rs:885
 msgid "Hardware keys"
 msgstr ""
 
-#: shell/ui/settings.slint:575 shell/src/ctl_settings.rs:747 shell/src/ctl_settings.rs:801
+#: shell/ui/settings.slint:575 shell/src/ctl_settings.rs:747 shell/src/ctl_settings.rs:802
 msgid "Gestures"
 msgstr "Жесты"
 
@@ -2042,7 +2046,7 @@ msgstr "Что открывает двойное нажатие питания"
 msgid "Display size"
 msgstr "Размер интерфейса"
 
-#: shell/ui/settings.slint:578 shell/ui/settings.slint:1022 shell/src/ctl_settings.rs:750
+#: shell/ui/settings.slint:578 shell/ui/settings.slint:1029 shell/src/ctl_settings.rs:750
 msgid "Small"
 msgstr "Мелкий"
 
@@ -2050,7 +2054,7 @@ msgstr "Мелкий"
 msgid "Default"
 msgstr "Обычный"
 
-#: shell/ui/settings.slint:578 shell/ui/settings.slint:1022 shell/src/ctl_settings.rs:750
+#: shell/ui/settings.slint:578 shell/ui/settings.slint:1029 shell/src/ctl_settings.rs:750
 msgid "Large"
 msgstr "Крупный"
 
@@ -2078,347 +2082,359 @@ msgstr "2 минуты"
 msgid "5 minutes"
 msgstr "5 минут"
 
-#: shell/ui/settings.slint:584 shell/ui/settings.slint:665
+#: shell/ui/settings.slint:584 shell/ui/settings.slint:672
 msgid "Never"
 msgstr "Никогда"
 
-#: shell/ui/settings.slint:589 shell/src/ctl_settings.rs:754
+#: shell/ui/settings.slint:590 shell/src/ctl_settings.rs:754
+msgid "Outer screen"
+msgstr "Внешний экран"
+
+#: shell/ui/settings.slint:591
+msgid "Mini"
+msgstr "Мини"
+
+#: shell/ui/settings.slint:591
+msgid "Full"
+msgstr "Полный"
+
+#: shell/ui/settings.slint:596 shell/src/ctl_settings.rs:755
 msgid "Frame rate"
 msgstr "Частота кадров"
 
-#: shell/ui/settings.slint:616 shell/src/ctl_settings.rs:819
+#: shell/ui/settings.slint:623 shell/src/ctl_settings.rs:820
 msgid "Battery Saver on"
 msgstr "Экономия включена"
 
-#: shell/ui/settings.slint:616
+#: shell/ui/settings.slint:623
 msgid "On battery"
 msgstr "От батареи"
 
-#: shell/ui/settings.slint:628
+#: shell/ui/settings.slint:635
 msgid "Since last charge"
 msgstr "С последней зарядки"
 
-#: shell/ui/settings.slint:637
+#: shell/ui/settings.slint:644
 msgid "Use the tablet on battery for a while to see the apps here"
 msgstr "Попользуйтесь tablet от батареи, и здесь появятся приложения"
 
-#: shell/ui/settings.slint:637
+#: shell/ui/settings.slint:644
 msgid "Use the phone on battery for a while to see the apps here"
 msgstr "Попользуйтесь phone от батареи, и здесь появятся приложения"
 
-#: shell/ui/settings.slint:654 shell/ui/settings.slint:656 shell/src/controller.rs:322
+#: shell/ui/settings.slint:661 shell/ui/settings.slint:663 shell/src/controller.rs:322
 msgid "Battery Saver"
 msgstr "Экономия заряда"
 
-#: shell/ui/settings.slint:657
+#: shell/ui/settings.slint:664
 msgid "slower graphics"
 msgstr "медленнее графика"
 
-#: shell/ui/settings.slint:662
+#: shell/ui/settings.slint:669
 msgid "Turn on automatically"
 msgstr "Включать самому"
 
-#: shell/ui/settings.slint:665
+#: shell/ui/settings.slint:672
 msgid "At "
 msgstr "При "
 
-#: shell/ui/settings.slint:665
+#: shell/ui/settings.slint:672
 msgid "%, off again on the charger"
 msgstr "%, выключится на зарядке"
 
-#: shell/ui/settings.slint:674
+#: shell/ui/settings.slint:681
 msgid "Alerts"
 msgstr "Предупреждения"
 
-#: shell/ui/settings.slint:677
+#: shell/ui/settings.slint:684
 msgid "Low battery warning"
 msgstr "Предупреждение о разряде"
 
-#: shell/ui/settings.slint:680
+#: shell/ui/settings.slint:687
 msgid "A notification at "
 msgstr "Уведомление при "
 
-#: shell/ui/settings.slint:689
+#: shell/ui/settings.slint:696
 msgid "Standby"
 msgstr "Ожидание"
 
-#: shell/ui/settings.slint:691
+#: shell/ui/settings.slint:698
 msgid "Close apps in standby"
 msgstr "Закрывать приложения в ожидании"
 
-#: shell/ui/settings.slint:692
+#: shell/ui/settings.slint:699
 msgid "A minute after the screen goes off"
 msgstr "Через минуту после гашения экрана"
 
-#: shell/ui/settings.slint:697
+#: shell/ui/settings.slint:704
 msgid "Keep running"
 msgstr "Оставлять работать"
 
-#: shell/ui/settings.slint:705
+#: shell/ui/settings.slint:712
 msgid "Battery health"
 msgstr "Состояние батареи"
 
-#: shell/ui/settings.slint:706
+#: shell/ui/settings.slint:713
 msgid "Health"
 msgstr "Состояние"
 
-#: shell/ui/settings.slint:707
+#: shell/ui/settings.slint:714
 msgid "Charge cycles"
 msgstr "Циклов заряда"
 
-#: shell/ui/settings.slint:723
+#: shell/ui/settings.slint:730
 msgid "used of "
 msgstr "занято из "
 
-#: shell/ui/settings.slint:740
+#: shell/ui/settings.slint:747
 msgid "What uses the space"
 msgstr "Что занимает место"
 
-#: shell/ui/settings.slint:746
+#: shell/ui/settings.slint:753
 msgid "Measuring apps and files"
 msgstr "Считаю приложения и файлы"
 
-#: shell/ui/settings.slint:754
+#: shell/ui/settings.slint:761
 msgid "Memory (RAM)"
 msgstr "Память (ОЗУ)"
 
-#: shell/ui/settings.slint:754
+#: shell/ui/settings.slint:761
 msgid "{} of {} MB in use"
 msgstr "Занято {} из {} МБ"
 
-#: shell/ui/settings.slint:773
+#: shell/ui/settings.slint:780
 msgid "Suspending"
 msgstr "Приостанавливаю"
 
-#: shell/ui/settings.slint:773
+#: shell/ui/settings.slint:780
 msgid "Set up failed"
 msgstr "Настроить не вышло"
 
-#: shell/ui/settings.slint:790
+#: shell/ui/settings.slint:797
 msgid "Please wait…"
 msgstr "Подождите…"
 
-#: shell/ui/settings.slint:790
+#: shell/ui/settings.slint:797
 msgid "Set up"
 msgstr "Настроить"
 
-#: shell/ui/settings.slint:790
+#: shell/ui/settings.slint:797
 msgid "Suspend"
 msgstr "Приостановить"
 
-#: shell/ui/settings.slint:790 apps/maps/ui/app.slint:444
+#: shell/ui/settings.slint:797 apps/maps/ui/app.slint:444
 msgid "Start"
 msgstr "Запустить"
 
-#: shell/ui/settings.slint:798
+#: shell/ui/settings.slint:805
 msgid "Ready at start"
 msgstr "Готов при включении"
 
-#: shell/ui/settings.slint:799
+#: shell/ui/settings.slint:806
 msgid "Android starts by itself after the tablet turns on, then sleeps. The first Android app opens in seconds instead of about a minute, but Android keeps memory busy"
 msgstr "Android запускается сам после того, как tablet включится, а потом засыпает. Первое приложение Android открывается за секунды вместо примерно минуты, но Android держит память занятой"
 
-#: shell/ui/settings.slint:799
+#: shell/ui/settings.slint:806
 msgid "Android starts by itself after the phone turns on, then sleeps. The first Android app opens in seconds instead of about a minute, but Android keeps memory busy"
 msgstr "Android запускается сам после того, как phone включится, а потом засыпает. Первое приложение Android открывается за секунды вместо примерно минуты, но Android держит память занятой"
 
-#: shell/ui/settings.slint:821 shell/ui/settings.slint:822 apps/code/src/ui.rs:943
+#: shell/ui/settings.slint:828 shell/ui/settings.slint:829 apps/code/src/ui.rs:943
 msgid "Checking…"
 msgstr "Проверяю…"
 
-#: shell/ui/settings.slint:824
+#: shell/ui/settings.slint:831
 msgid "Download and install"
 msgstr "Скачать и установить"
 
-#: shell/ui/settings.slint:824
+#: shell/ui/settings.slint:831
 msgid "Check for update"
 msgstr "Проверить обновления"
 
-#: shell/ui/settings.slint:862
+#: shell/ui/settings.slint:869
 msgid "Managed by Android"
 msgstr "Управляется Android"
 
-#: shell/ui/settings.slint:862
+#: shell/ui/settings.slint:869
 msgid "Installed from the Linux repositories"
 msgstr "Установлено из репозиториев Linux"
 
-#: shell/ui/settings.slint:862
+#: shell/ui/settings.slint:869
 msgid "Part of Cheip OS"
 msgstr "Часть Cheip OS"
 
-#: shell/ui/settings.slint:863
+#: shell/ui/settings.slint:870
 msgid "Version"
 msgstr "Версия"
 
-#: shell/ui/settings.slint:863
+#: shell/ui/settings.slint:870
 msgid "From Android"
 msgstr "Из Android"
 
-#: shell/ui/settings.slint:863
+#: shell/ui/settings.slint:870
 msgid "Updated with the system"
 msgstr "Обновляется вместе с системой"
 
-#: shell/ui/settings.slint:866 shell/ui/store.slint:138
+#: shell/ui/settings.slint:873 shell/ui/store.slint:138
 msgid "Permissions"
 msgstr "Разрешения"
 
-#: shell/ui/settings.slint:1015
+#: shell/ui/settings.slint:1022
 msgid "Home screen"
 msgstr "Главный экран"
 
-#: shell/ui/settings.slint:1016
+#: shell/ui/settings.slint:1023
 msgid "App names"
 msgstr "Подписи приложений"
 
-#: shell/ui/settings.slint:1016
+#: shell/ui/settings.slint:1023
 msgid "Show the name under each app"
 msgstr "Показывать имя под каждым значком"
 
-#: shell/ui/settings.slint:1017
+#: shell/ui/settings.slint:1024
 msgid "Home widgets"
 msgstr "Виджеты на экране"
 
-#: shell/ui/settings.slint:1017
+#: shell/ui/settings.slint:1024
 msgid "Hold an empty spot on the home to add or move them"
 msgstr "Держите пустое место на экране, чтобы добавить или подвинуть"
 
-#: shell/ui/settings.slint:1020 shell/ui/settings.slint:1021 shell/src/ctl_settings.rs:755
+#: shell/ui/settings.slint:1027 shell/ui/settings.slint:1028 shell/src/ctl_settings.rs:756
 msgid "Home grid"
 msgstr "Сетка экрана"
 
-#: shell/ui/settings.slint:1020
+#: shell/ui/settings.slint:1027
 msgid " (columns x rows)"
 msgstr " (столбцы x строки)"
 
-#: shell/ui/settings.slint:1020 shell/ui/settings.slint:1021
+#: shell/ui/settings.slint:1027 shell/ui/settings.slint:1028
 msgid " columns"
 msgstr " столбца"
 
-#: shell/ui/settings.slint:1021 shell/src/calendar.rs
+#: shell/ui/settings.slint:1028 shell/src/calendar.rs
 msgid "As many columns as fit"
 msgstr "Сколько столбцов поместится"
 
-#: shell/ui/settings.slint:1021
+#: shell/ui/settings.slint:1028
 msgid ", next to the big clock"
 msgstr ", рядом с большими часами"
 
-#: shell/ui/settings.slint:1022 shell/src/ctl_settings.rs:756
+#: shell/ui/settings.slint:1029 shell/src/ctl_settings.rs:757
 msgid "Icon size"
 msgstr "Размер значков"
 
-#: shell/ui/settings.slint:1022
+#: shell/ui/settings.slint:1029
 msgid "Normal"
 msgstr "Обычный"
 
-#: shell/ui/settings.slint:1023
+#: shell/ui/settings.slint:1030
 msgid "Wallpaper"
 msgstr "Обои"
 
-#: shell/ui/settings.slint:1036
+#: shell/ui/settings.slint:1043
 msgid "Color palette"
 msgstr "Палитра"
 
-#: shell/ui/settings.slint:1057
+#: shell/ui/settings.slint:1064
 msgid "Color style"
 msgstr "Стиль цвета"
 
-#: shell/ui/settings.slint:1058
+#: shell/ui/settings.slint:1065
 msgid "Tonal"
 msgstr "Тональный"
 
-#: shell/ui/settings.slint:1058
+#: shell/ui/settings.slint:1065
 msgid "Vibrant"
 msgstr "Яркий"
 
-#: shell/ui/settings.slint:1058
+#: shell/ui/settings.slint:1065
 msgid "Expressive"
 msgstr "Живой"
 
-#: shell/ui/settings.slint:1058
+#: shell/ui/settings.slint:1065
 msgid "Neutral"
 msgstr "Нейтральный"
 
-#: shell/ui/settings.slint:1058
+#: shell/ui/settings.slint:1065
 msgid "Mono"
 msgstr "Моно"
 
-#: shell/ui/settings.slint:1063
+#: shell/ui/settings.slint:1070
 msgid "AMOLED black"
 msgstr "Чёрный AMOLED"
 
-#: shell/ui/settings.slint:1063
+#: shell/ui/settings.slint:1070
 msgid "Black everywhere, wallpaper included, with Lumia colours"
 msgstr "Чёрное везде, вместе с обоями, с цветами Lumia"
 
-#: shell/ui/settings.slint:1067
+#: shell/ui/settings.slint:1074
 msgid "Theme"
 msgstr "Тема"
 
-#: shell/ui/settings.slint:1068
+#: shell/ui/settings.slint:1075
 msgid "Dark"
 msgstr "Тёмная"
 
-#: shell/ui/settings.slint:1068
+#: shell/ui/settings.slint:1075
 msgid "Light"
 msgstr "Светлая"
 
-#: shell/ui/settings.slint:1068
+#: shell/ui/settings.slint:1075
 msgid "Auto"
 msgstr "Авто"
 
-#: shell/ui/settings.slint:1069
+#: shell/ui/settings.slint:1076
 msgid "Icon shape"
 msgstr "Форма значков"
 
-#: shell/ui/settings.slint:1085
+#: shell/ui/settings.slint:1092
 msgid "Icon pack"
 msgstr "Набор значков"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Themed"
 msgstr "По теме"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Icons follow your wallpaper colors"
 msgstr "Значки в цветах обоев"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Colorful"
 msgstr "Цветные"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Each app with its own color"
 msgstr "У каждого приложения свой цвет"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Monochrome"
 msgstr "Монохромные"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Neutral icons, no color"
 msgstr "Нейтральные значки без цвета"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Outline"
 msgstr "Контур"
 
-#: shell/ui/settings.slint:1086
+#: shell/ui/settings.slint:1093
 msgid "Thin outline, transparent"
 msgstr "Тонкий контур, прозрачный"
 
-#: shell/ui/settings.slint:1123
+#: shell/ui/settings.slint:1130
 msgid "Keep running in standby"
 msgstr "Оставлять работать в ожидании"
 
-#: shell/ui/settings.slint:1124
+#: shell/ui/settings.slint:1131
 msgid "The others close a minute after the screen goes off"
 msgstr "Остальные закрываются через минуту после гашения"
 
-#: shell/ui/settings.slint:1137
+#: shell/ui/settings.slint:1144
 msgid "  ·  always"
 msgstr "  ·  всегда"
 
-#: shell/ui/settings.slint:1222
+#: shell/ui/settings.slint:1229
 msgid "Changing language…"
 msgstr "Меняю язык…"
 
@@ -3374,7 +3390,7 @@ msgstr ""
 msgid "Setting up Android…"
 msgstr ""
 
-#: shell/src/calendar.rs shell/src/ctl_settings.rs:924
+#: shell/src/calendar.rs shell/src/ctl_settings.rs:925
 msgid "Not reported"
 msgstr "Не сообщается"
 
@@ -3986,35 +4002,35 @@ msgstr "Микрофон ничего не записал"
 msgid "Hold the microphone to record, let go to send"
 msgstr "Держите микрофон, чтобы записать, отпустите, чтобы отправить"
 
-#: shell/src/controller.rs:1361
+#: shell/src/controller.rs:1364
 msgid "%1 of %2 MB"
 msgstr ""
 
-#: shell/src/controller.rs:2419
+#: shell/src/controller.rs:2422
 msgid "All day"
 msgstr ""
 
-#: shell/src/controller.rs:2661 shell/src/controller.rs:2680 shell/src/controller.rs:2719
+#: shell/src/controller.rs:2664 shell/src/controller.rs:2683 shell/src/controller.rs:2722
 msgid "You're up to date"
 msgstr "Всё обновлено"
 
-#: shell/src/controller.rs:2721
+#: shell/src/controller.rs:2724
 msgid "Server unreachable"
 msgstr "Сервер недоступен"
 
-#: shell/src/controller.rs:2745 shell/src/controller.rs:2812
+#: shell/src/controller.rs:2748 shell/src/controller.rs:2815
 msgid "Installed, restart to finish"
 msgstr "Установлено, перезагрузите для завершения"
 
-#: shell/src/controller.rs:2748 shell/src/ctl_store.rs:849
+#: shell/src/controller.rs:2751 shell/src/ctl_store.rs:849
 msgid "Downloading…"
 msgstr "Скачиваю…"
 
-#: shell/src/controller.rs:2814
+#: shell/src/controller.rs:2817
 msgid "Install failed, try again"
 msgstr "Не удалось установить, попробуйте ещё раз"
 
-#: shell/src/controller.rs:3242
+#: shell/src/controller.rs:3245
 msgid "Tap Check to look for updates"
 msgstr "Нажмите «Проверить», чтобы найти обновления"
 
@@ -4026,55 +4042,55 @@ msgstr "Снимок экрана не вышел"
 msgid "Couldn't save the screenshot"
 msgstr "Снимок экрана не сохранился"
 
-#: shell/src/controller.rs:1786
+#: shell/src/controller.rs:1789
 msgid "Charging: Battery Saver off"
 msgstr "Зарядка: экономия выключена"
 
-#: shell/src/controller.rs:2799
+#: shell/src/controller.rs:2802
 msgid "Apps updated. The screen comes back in a moment"
 msgstr "Приложения обновлены. Экран вернётся через миг"
 
-#: shell/src/controller.rs:2932
+#: shell/src/controller.rs:2935
 msgid "The screen comes back in a moment with the new size"
 msgstr "Экран вернётся через миг с новым размером"
 
-#: shell/src/controller.rs:3418
+#: shell/src/controller.rs:3421
 msgid "Could not change it"
 msgstr "Изменить не вышло"
 
-#: shell/src/controller.rs:3426
+#: shell/src/controller.rs:3429
 msgid "Android is not part of this system image"
 msgstr "Android нет в этой сборке системы"
 
-#: shell/src/controller.rs:3431
+#: shell/src/controller.rs:3434
 msgid "Android is busy, wait a moment"
 msgstr "Android занят, подождите"
 
-#: shell/src/controller.rs:3437
+#: shell/src/controller.rs:3440
 msgid "Downloading Android, about 1.1 GB. Follow it in the notifications"
 msgstr ""
 
-#: shell/src/controller.rs:3439
+#: shell/src/controller.rs:3442
 msgid "Downloading Android, about 600 MB. Follow it in the notifications"
 msgstr ""
 
-#: shell/src/controller.rs:3450
+#: shell/src/controller.rs:3453
 msgid "Starting Android"
 msgstr "Запускаю Android"
 
-#: shell/src/controller.rs:3728
+#: shell/src/controller.rs:3731
 msgid "Three at most: take one off first"
 msgstr "Больше трёх нельзя: сначала уберите один"
 
-#: shell/src/controller.rs:3780
+#: shell/src/controller.rs:3783
 msgid "Add the app from the Store first"
 msgstr "Сначала поставьте приложение из магазина"
 
-#: shell/src/controller.rs:4106
+#: shell/src/controller.rs:4109
 msgid "Give the event a title"
 msgstr "Дайте событию название"
 
-#: shell/src/controller.rs:4130
+#: shell/src/controller.rs:4133
 msgid "Event deleted"
 msgstr "Событие удалено"
 
@@ -4567,422 +4583,426 @@ msgid "Turn the screen off after a while"
 msgstr "Гасить экран через некоторое время"
 
 #: shell/src/ctl_settings.rs:754
+msgid "Mini, full or off when the phone is closed"
+msgstr "Мини, полный или выключен, когда телефон закрыт"
+
+#: shell/src/ctl_settings.rs:755
 msgid "Dynamic, 30 or 60 fps (more on faster screens)"
 msgstr "Переменная, 30 или 60 кадров/с (на быстрых экранах больше)"
 
-#: shell/src/ctl_settings.rs:760
+#: shell/src/ctl_settings.rs:761
 msgid "Use Night Light"
 msgstr "Включить ночной свет"
 
-#: shell/src/ctl_settings.rs:760
+#: shell/src/ctl_settings.rs:761
 msgid "Tints the screen amber, easier on the eyes at night"
 msgstr "Подкрашивает экран янтарным, ночью глазам легче"
 
-#: shell/src/ctl_settings.rs:761
+#: shell/src/ctl_settings.rs:762
 msgid "Intensity"
 msgstr "Насыщенность"
 
-#: shell/src/ctl_settings.rs:762
+#: shell/src/ctl_settings.rs:763
 msgid "Schedule"
 msgstr "Расписание"
 
-#: shell/src/ctl_settings.rs:763
+#: shell/src/ctl_settings.rs:764
 msgid "Turn on by itself"
 msgstr "Включать самому"
 
-#: shell/src/ctl_settings.rs:766
+#: shell/src/ctl_settings.rs:767
 msgid "Sunset and sunrise where the Weather app shows you"
 msgstr "Закат и восход там, где показывает «Погода»"
 
-#: shell/src/ctl_settings.rs:771 shell/src/ctl_settings.rs:771
+#: shell/src/ctl_settings.rs:772 shell/src/ctl_settings.rs:772
 msgid "Instant transitions, smoother on this phone"
 msgstr "Мгновенные переходы, на этом телефоне плавнее"
 
-#: shell/src/ctl_settings.rs:774
+#: shell/src/ctl_settings.rs:775
 msgid "Device unlock"
 msgstr "Разблокировка устройства"
 
-#: shell/src/ctl_settings.rs:775 shell/src/ctl_settings.rs:780
+#: shell/src/ctl_settings.rs:776 shell/src/ctl_settings.rs:781
 msgid "Lock screen"
 msgstr "Экран блокировки"
 
-#: shell/src/ctl_settings.rs:776
+#: shell/src/ctl_settings.rs:777
 msgid "Saved passwords"
 msgstr "Сохранённые пароли"
 
-#: shell/src/ctl_settings.rs:776
+#: shell/src/ctl_settings.rs:777
 msgid "Kept encrypted, but with no PIN or pattern anyone holding the unlocked storage can open them. Set a screen lock to protect them"
 msgstr "Хранятся зашифрованными, но без ПИН-кода или узора их откроет любой, у кого в руках разблокированная память. Поставьте блокировку экрана"
 
-#: shell/src/ctl_settings.rs:776
+#: shell/src/ctl_settings.rs:777
 msgid "Encrypted, opened only by your PIN or pattern after a restart"
 msgstr "Зашифрованы, после перезапуска открываются только вашим ПИН-кодом или узором"
 
-#: shell/src/ctl_settings.rs:777
+#: shell/src/ctl_settings.rs:778
 msgid "Privacy"
 msgstr "Личные данные"
 
-#: shell/src/ctl_settings.rs:778 shell/src/ctl_settings.rs:778
+#: shell/src/ctl_settings.rs:779 shell/src/ctl_settings.rs:779
 msgid "No account, no ads, no tracking: nothing about you leaves the phone"
 msgstr "Ни учётных записей, ни рекламы, ни слежки: ничего о вас не уходит с телефона"
 
-#: shell/src/ctl_settings.rs:781
+#: shell/src/ctl_settings.rs:782
 msgid "Screen lock"
 msgstr "Блокировка экрана"
 
-#: shell/src/ctl_settings.rs:782
+#: shell/src/ctl_settings.rs:783
 msgid "Swipe"
 msgstr "Провести"
 
-#: shell/src/ctl_settings.rs:783
+#: shell/src/ctl_settings.rs:784
 msgid "PIN"
 msgstr "ПИН"
 
-#: shell/src/ctl_settings.rs:784
+#: shell/src/ctl_settings.rs:785
 msgid "Pattern"
 msgstr "Узор"
 
-#: shell/src/ctl_settings.rs:786
+#: shell/src/ctl_settings.rs:787
 msgid "Left shortcut"
 msgstr "Левый ярлык"
 
-#: shell/src/ctl_settings.rs:787
+#: shell/src/ctl_settings.rs:788
 msgid "Right shortcut"
 msgstr "Правый ярлык"
 
-#: shell/src/ctl_settings.rs:789
+#: shell/src/ctl_settings.rs:790
 msgid "On the lock screen"
 msgstr "На экране блокировки"
 
-#: shell/src/ctl_settings.rs:793
+#: shell/src/ctl_settings.rs:794
 msgid "Use location"
 msgstr "Использовать местоположение"
 
-#: shell/src/ctl_settings.rs:793
+#: shell/src/ctl_settings.rs:794
 msgid "GPS of the modem"
 msgstr "GPS модема"
 
-#: shell/src/ctl_settings.rs:793
+#: shell/src/ctl_settings.rs:794
 msgid "Works once the modem starts"
 msgstr "Заработает, когда запустится модем"
 
-#: shell/src/ctl_settings.rs:794
+#: shell/src/ctl_settings.rs:795
 msgid "Weather finds places by name, without location"
 msgstr "«Погода» ищет места по названию, без геолокации"
 
-#: shell/src/ctl_settings.rs:800
+#: shell/src/ctl_settings.rs:801
 msgid "Languages"
 msgstr "Языки"
 
-#: shell/src/ctl_settings.rs:801 shell/src/ctl_settings.rs:801 shell/src/ctl_settings.rs:887
+#: shell/src/ctl_settings.rs:802 shell/src/ctl_settings.rs:802 shell/src/ctl_settings.rs:888
 msgid "Press power twice"
 msgstr "Двойное нажатие питания"
 
-#: shell/src/ctl_settings.rs:802
+#: shell/src/ctl_settings.rs:803
 msgid "Vibration, key popup"
 msgstr "Вибрация, всплывающие буквы"
 
-#: shell/src/ctl_settings.rs:803
+#: shell/src/ctl_settings.rs:804
 msgid "Date & time"
 msgstr "Дата и время"
 
-#: shell/src/ctl_settings.rs:807 shell/src/ctl_settings.rs:807
+#: shell/src/ctl_settings.rs:808 shell/src/ctl_settings.rs:808
 msgid "RAM swap: %1"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:808
+#: shell/src/ctl_settings.rs:809
 msgid "More apps stay open: memory they are not using is compressed in RAM. Fast, nothing written to storage"
 msgstr "Больше приложений остаётся открытыми: неиспользуемая память сжимается прямо в ОЗУ. Быстро, на накопитель ничего не пишется"
 
-#: shell/src/ctl_settings.rs:809
+#: shell/src/ctl_settings.rs:810
 msgid "RAM"
 msgstr "ОЗУ"
 
-#: shell/src/ctl_settings.rs:809 shell/src/ctl_settings.rs:809 shell/src/ctl_settings.rs:811
+#: shell/src/ctl_settings.rs:810 shell/src/ctl_settings.rs:810 shell/src/ctl_settings.rs:812
 msgid "%1 of %2 MB in use"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:811
+#: shell/src/ctl_settings.rs:812
 msgid "RAM swap now"
 msgstr "Сжатая подкачка сейчас"
 
-#: shell/src/ctl_settings.rs:811 shell/src/ctl_settings.rs:812
+#: shell/src/ctl_settings.rs:812 shell/src/ctl_settings.rs:813
 msgid " (%1 MB compressed in RAM + %2 MB on storage)"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:811 shell/src/ctl_settings.rs:812
+#: shell/src/ctl_settings.rs:812 shell/src/ctl_settings.rs:813
 msgid " (compressed in RAM)"
 msgstr " (сжато в ОЗУ)"
 
-#: shell/src/ctl_settings.rs:811
+#: shell/src/ctl_settings.rs:812
 msgid "Not running: move the slider to start it"
 msgstr "Не работает: двиньте ползунок, чтобы запустить"
 
-#: shell/src/ctl_settings.rs:817
+#: shell/src/ctl_settings.rs:818
 msgid "Performance"
 msgstr "Быстродействие"
 
-#: shell/src/ctl_settings.rs:819 shell/src/ctl_settings.rs:819
+#: shell/src/ctl_settings.rs:820 shell/src/ctl_settings.rs:820
 msgid "slower graphics, until you turn it off"
 msgstr "медленнее графика, пока не выключите"
 
-#: shell/src/ctl_settings.rs:825 shell/src/ctl_settings.rs:825
+#: shell/src/ctl_settings.rs:826 shell/src/ctl_settings.rs:826
 msgid "CPU top speed: %1"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:825 shell/src/ctl_settings.rs:825
+#: shell/src/ctl_settings.rs:826 shell/src/ctl_settings.rs:826
 msgid " (overclock)"
 msgstr " (разгон)"
 
-#: shell/src/ctl_settings.rs:829 shell/src/ctl_settings.rs:831
+#: shell/src/ctl_settings.rs:830 shell/src/ctl_settings.rs:832
 msgid "Overclock"
 msgstr "Разгон"
 
-#: shell/src/ctl_settings.rs:829 shell/src/ctl_settings.rs:829
+#: shell/src/ctl_settings.rs:830 shell/src/ctl_settings.rs:830
 msgid "Turned off: the phone restarted while testing it"
 msgstr "Выключен: телефон перезапустился во время проверки"
 
-#: shell/src/ctl_settings.rs:829
+#: shell/src/ctl_settings.rs:830
 msgid "Faster top speeds for this processor. Warmer, more battery; turns itself off after a crash"
 msgstr "Более высокие частоты процессора. Теплее, больше расход, после сбоя выключается сам"
 
-#: shell/src/ctl_settings.rs:831
+#: shell/src/ctl_settings.rs:832
 msgid "Not available on this processor"
 msgstr "На этом процессоре недоступно"
 
-#: shell/src/ctl_settings.rs:836 shell/src/ctl_settings.rs:924
+#: shell/src/ctl_settings.rs:837 shell/src/ctl_settings.rs:925
 msgid "Processor"
 msgstr "Процессор"
 
-#: shell/src/ctl_settings.rs:837
+#: shell/src/ctl_settings.rs:838
 msgid "Cores"
 msgstr "Ядра"
 
-#: shell/src/ctl_settings.rs:838
+#: shell/src/ctl_settings.rs:839
 msgid "Graphics"
 msgstr "Графика"
 
-#: shell/src/ctl_settings.rs:846
+#: shell/src/ctl_settings.rs:847
 msgid "Graphics overclock"
 msgstr "Разгон графики"
 
-#: shell/src/ctl_settings.rs:846 shell/src/ctl_settings.rs:846 shell/src/ctl_settings.rs:849
+#: shell/src/ctl_settings.rs:847 shell/src/ctl_settings.rs:847 shell/src/ctl_settings.rs:850
 msgid "Not safe on this phone yet: it could stop it from starting"
 msgstr "На этом телефоне пока небезопасно: может перестать включаться"
 
-#: shell/src/ctl_settings.rs:846 shell/src/ctl_settings.rs:846 shell/src/ctl_settings.rs:851
+#: shell/src/ctl_settings.rs:847 shell/src/ctl_settings.rs:847 shell/src/ctl_settings.rs:852
 msgid "Not available on this phone yet"
 msgstr "На этом телефоне пока недоступно"
 
-#: shell/src/ctl_settings.rs:849 shell/src/ctl_settings.rs:851 shell/src/ctl_settings.rs:853
+#: shell/src/ctl_settings.rs:850 shell/src/ctl_settings.rs:852 shell/src/ctl_settings.rs:854
 msgid "Deep sleep"
 msgstr "Глубокий сон"
 
-#: shell/src/ctl_settings.rs:853 shell/src/ctl_settings.rs:853
+#: shell/src/ctl_settings.rs:854 shell/src/ctl_settings.rs:854
 msgid "On: the processor rests between tasks (%1)"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:858
+#: shell/src/ctl_settings.rs:859
 msgid "Sleep with the screen off"
 msgstr "Спать с погашенным экраном"
 
-#: shell/src/ctl_settings.rs:858
+#: shell/src/ctl_settings.rs:859
 msgid "Much longer battery. Messages and notifications arrive when the phone wakes up"
 msgstr "Батарея живёт куда дольше. Сообщения и уведомления приходят, когда телефон просыпается"
 
-#: shell/src/ctl_settings.rs:861
+#: shell/src/ctl_settings.rs:862
 msgid "More"
 msgstr "Ещё"
 
-#: shell/src/ctl_settings.rs:862 shell/src/ctl_settings.rs:903
+#: shell/src/ctl_settings.rs:863 shell/src/ctl_settings.rs:904
 msgid "Reset options"
 msgstr "Сброс"
 
-#: shell/src/ctl_settings.rs:866 shell/src/ctl_settings.rs:908
+#: shell/src/ctl_settings.rs:867 shell/src/ctl_settings.rs:909
 msgid "Developer options"
 msgstr "Для разработчика"
 
-#: shell/src/ctl_settings.rs:866
+#: shell/src/ctl_settings.rs:867
 msgid "Frame rate, test updates"
 msgstr "Частота кадров, пробные обновления"
 
-#: shell/src/ctl_settings.rs:870 shell/src/system.rs:1723
+#: shell/src/ctl_settings.rs:871 shell/src/system.rs:1734
 msgid "Restart into Windows Phone"
 msgstr "Перезапустить в Windows Phone"
 
-#: shell/src/ctl_settings.rs:870
+#: shell/src/ctl_settings.rs:871
 msgid "Tap again to restart now"
 msgstr "Нажмите ещё раз, чтобы перезапустить"
 
-#: shell/src/ctl_settings.rs:870
+#: shell/src/ctl_settings.rs:871
 msgid "Windows starts first after this"
 msgstr "После этого первой запустится Windows"
 
-#: shell/src/ctl_settings.rs:886
+#: shell/src/ctl_settings.rs:887
 msgid "Quick actions"
 msgstr "Быстрые действия"
 
-#: shell/src/ctl_settings.rs:887 shell/src/ctl_settings.rs:887
+#: shell/src/ctl_settings.rs:888 shell/src/ctl_settings.rs:888
 msgid "Opens: %1"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:894
+#: shell/src/ctl_settings.rs:895
 msgid "Set time automatically"
 msgstr "Время автоматически"
 
-#: shell/src/ctl_settings.rs:894
+#: shell/src/ctl_settings.rs:895
 msgid "From the internet, when there is a connection"
 msgstr "Из интернета, когда есть связь"
 
-#: shell/src/ctl_settings.rs:897
+#: shell/src/ctl_settings.rs:898
 msgid "Set date and time"
 msgstr "Задать дату и время"
 
-#: shell/src/ctl_settings.rs:900
+#: shell/src/ctl_settings.rs:901
 msgid "Use 24-hour format"
 msgstr "24-часовой формат"
 
-#: shell/src/ctl_settings.rs:904
+#: shell/src/ctl_settings.rs:905
 msgid "Reset Wi-Fi, mobile & Bluetooth"
 msgstr "Сбросить Wi-Fi, мобильную сеть и Bluetooth"
 
-#: shell/src/ctl_settings.rs:904
+#: shell/src/ctl_settings.rs:905
 msgid "Forget saved networks and paired devices"
 msgstr "Забыть сохранённые сети и сопряжённые устройства"
 
-#: shell/src/ctl_settings.rs:905
+#: shell/src/ctl_settings.rs:906
 msgid "Reset app preferences"
 msgstr "Сбросить настройки приложений"
 
-#: shell/src/ctl_settings.rs:905
+#: shell/src/ctl_settings.rs:906
 msgid "Settings go back to their defaults, some after a restart. The screen lock stays"
 msgstr "Настройки вернутся к исходным, часть — после перезапуска. Блокировка экрана останется"
 
-#: shell/src/ctl_settings.rs:909
+#: shell/src/ctl_settings.rs:910
 msgid "Show frame rate"
 msgstr "Показывать частоту кадров"
 
-#: shell/src/ctl_settings.rs:909
+#: shell/src/ctl_settings.rs:910
 msgid "Frames per second and renderer, in a corner"
 msgstr "Кадры в секунду и отрисовщик, в углу"
 
-#: shell/src/ctl_settings.rs:910
+#: shell/src/ctl_settings.rs:911
 msgid "Test updates"
 msgstr "Пробные обновления"
 
-#: shell/src/ctl_settings.rs:910
+#: shell/src/ctl_settings.rs:911
 msgid "New builds first, may have bugs"
 msgstr "Новые сборки раньше всех, бывают с ошибками"
 
-#: shell/src/ctl_settings.rs:911
+#: shell/src/ctl_settings.rs:912
 msgid "USB repair access"
 msgstr "Доступ для починки по USB"
 
-#: shell/src/ctl_settings.rs:911
+#: shell/src/ctl_settings.rs:912
 msgid "Lets the Cheip OS developer connect over the USB cable with his key, to fix this phone. From the next start"
 msgstr "Позволяет разработчику Cheip OS подключиться по кабелю USB своим ключом, чтобы починить этот телефон. Со следующего запуска"
 
-#: shell/src/ctl_settings.rs:921
+#: shell/src/ctl_settings.rs:922
 msgid "This device"
 msgstr "Это устройство"
 
-#: shell/src/ctl_settings.rs:922 shell/src/ctl_settings.rs:1495
+#: shell/src/ctl_settings.rs:923 shell/src/ctl_settings.rs:1496
 msgid "Device name"
 msgstr "Имя устройства"
 
-#: shell/src/ctl_settings.rs:923
+#: shell/src/ctl_settings.rs:924
 msgid "Model"
 msgstr "Модель"
 
-#: shell/src/ctl_settings.rs:924 shell/src/ctl_settings.rs:924
+#: shell/src/ctl_settings.rs:925 shell/src/ctl_settings.rs:925
 msgid "%1 cores, up to %2"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:924 shell/src/ctl_settings.rs:924
+#: shell/src/ctl_settings.rs:925 shell/src/ctl_settings.rs:925
 msgid "%1 cores"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:927
+#: shell/src/ctl_settings.rs:928
 msgid "Screen"
 msgstr "Экран"
 
-#: shell/src/ctl_settings.rs:928
+#: shell/src/ctl_settings.rs:929
 msgid "Software"
 msgstr "Программы"
 
-#: shell/src/ctl_settings.rs:929
+#: shell/src/ctl_settings.rs:930
 msgid "Cheip OS version"
 msgstr "Версия Cheip OS"
 
-#: shell/src/ctl_settings.rs:931
+#: shell/src/ctl_settings.rs:932
 msgid "Kernel"
 msgstr "Ядро"
 
-#: shell/src/ctl_settings.rs:932
+#: shell/src/ctl_settings.rs:933
 msgid "Build number"
 msgstr "Номер сборки"
 
-#: shell/src/ctl_settings.rs:952
+#: shell/src/ctl_settings.rs:953
 msgid "1 app"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:952
+#: shell/src/ctl_settings.rs:953
 msgid "%1 apps"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:972
+#: shell/src/ctl_settings.rs:973
 msgid "%1, the largest is %2 (%3)"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:993 shell/src/ctl_settings.rs:1011
+#: shell/src/ctl_settings.rs:994 shell/src/ctl_settings.rs:1012
 msgid "Pictures, camera and videos"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:994 shell/src/ctl_settings.rs:1012
+#: shell/src/ctl_settings.rs:995 shell/src/ctl_settings.rs:1013
 msgid "Songs and recordings"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:995 shell/src/ctl_settings.rs:1013
+#: shell/src/ctl_settings.rs:996 shell/src/ctl_settings.rs:1014
 msgid "Documents and other files"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:996 shell/src/ctl_settings.rs:1014
+#: shell/src/ctl_settings.rs:997 shell/src/ctl_settings.rs:1015
 msgid "The Downloads folder"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:998 shell/src/ctl_settings.rs:1015
+#: shell/src/ctl_settings.rs:999 shell/src/ctl_settings.rs:1016
 msgid "The Android system images"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:1002 shell/src/ctl_settings.rs:1016
+#: shell/src/ctl_settings.rs:1003 shell/src/ctl_settings.rs:1017
 msgid "Cheip OS, caches and app settings"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:1009
+#: shell/src/ctl_settings.rs:1010
 msgid "6 apps, the largest is WhatsApp (412.0 MB)"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:1010
+#: shell/src/ctl_settings.rs:1011
 msgid "Foot, Mousepad"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:1055
+#: shell/src/ctl_settings.rs:1056
 msgid "%1 free"
 msgstr ""
 
-#: shell/src/ctl_settings.rs:1223
+#: shell/src/ctl_settings.rs:1224
 msgid "Start Android (open any Android app) to see and change what this app may use"
 msgstr "Запустите Android (откройте любое приложение Android), чтобы увидеть и изменить, чем пользуется это приложение"
 
-#: shell/src/ctl_settings.rs:1226
+#: shell/src/ctl_settings.rs:1227
 msgid "Reading from Android…"
 msgstr "Читаю из Android…"
 
-#: shell/src/ctl_settings.rs:1239
+#: shell/src/ctl_settings.rs:1240
 msgid "Android did not answer. Open the app once and come back"
 msgstr "Android не ответил. Откройте приложение разок и вернитесь"
 
-#: shell/src/ctl_settings.rs:1515
+#: shell/src/ctl_settings.rs:1516
 msgid "Wi-Fi did not come back: restart the phone"
 msgstr "Wi-Fi не вернулся: перезапустите телефон"
 
@@ -4990,39 +5010,39 @@ msgstr "Wi-Fi не вернулся: перезапустите телефон"
 msgid "Screen lock: swipe"
 msgstr "Блокировка экрана: провести"
 
-#: shell/src/ctl_settings.rs:1290
+#: shell/src/ctl_settings.rs:1291
 msgid "Android did not change it"
 msgstr "Android не изменил это"
 
-#: shell/src/ctl_settings.rs:1306
+#: shell/src/ctl_settings.rs:1307
 msgid "Letters and numbers only"
 msgstr "Только буквы и цифры"
 
-#: shell/src/ctl_settings.rs:1504
+#: shell/src/ctl_settings.rs:1505
 msgid "Developer options are already on"
 msgstr "Параметры разработчика уже включены"
 
-#: shell/src/ctl_settings.rs:1508
+#: shell/src/ctl_settings.rs:1509
 msgid "Developer options are on, in Settings > System"
 msgstr "Параметры разработчика включены, в «Настройки → Система»"
 
-#: shell/src/ctl_settings.rs:1595
+#: shell/src/ctl_settings.rs:1596
 msgid "Saved Wi-Fi networks and paired devices forgotten"
 msgstr "Сохранённые сети Wi-Fi и сопряжённые устройства забыты"
 
-#: shell/src/ctl_settings.rs:1609
+#: shell/src/ctl_settings.rs:1610
 msgid "App preferences reset, some apply after a restart"
 msgstr "Настройки приложений сброшены, часть сработает после перезапуска"
 
-#: shell/src/ctl_settings.rs:1623
+#: shell/src/ctl_settings.rs:1624
 msgid "All data erased"
 msgstr "Все данные стёрты"
 
-#: shell/src/ctl_settings.rs:1255
+#: shell/src/ctl_settings.rs:1256
 msgid "Cheip phone"
 msgstr "Телефон Cheip"
 
-#: shell/src/ctl_settings.rs:773
+#: shell/src/ctl_settings.rs:774
 msgid "Security & privacy"
 msgstr "Защита и личные данные"
 
@@ -5038,27 +5058,27 @@ msgstr "Нет связи со службой погоды. Показываю �
 msgid "No GPS signal yet. Try outside or near a window, then tap again"
 msgstr "Сигнала GPS пока нет. Попробуйте на улице или у окна и нажмите снова"
 
-#: shell/src/lib.rs:135
+#: shell/src/lib.rs:136
 msgid "Sesto Calende"
 msgstr "Сесто-Календе"
 
-#: shell/src/lib.rs:136
+#: shell/src/lib.rs:137
 msgid "Mostly sunny"
 msgstr "В основном солнечно"
 
-#: shell/src/system.rs:1307
+#: shell/src/system.rs:1318
 msgid "%1 of %2 cores, up to %3"
 msgstr "%1 из %2 ядер, до %3"
 
-#: shell/src/system.rs:1722
+#: shell/src/system.rs:1733
 msgid "restart the phone"
 msgstr "перезапустите телефон"
 
-#: shell/src/system.rs:1724
+#: shell/src/system.rs:1735
 msgid "headphones and a phone number"
 msgstr "наушники и номер телефона"
 
-#: shell/src/system.rs:1725
+#: shell/src/system.rs:1736
 msgid "This phone has a 32-bit processor"
 msgstr "У этого телефона 32-битный процессор"
 

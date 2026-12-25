@@ -836,6 +836,18 @@ export global MailG {
 
 export struct MediaRow { id: string, title: string, sub: string, art: image, has-art: bool, letter: string, playing: bool }
 // What plays now (Music, Radio, Podcasts share one player)
+// The outer screen of a foldable (src/ctl_cover.rs)
+export global Cover {
+    // the phone has a second screen of its own
+    in property <bool> available: false;
+    // closed, what it shows: 0 its own small page, 1 the whole interface, 2 nothing
+    in property <int> mode: 0;
+    // the small page is up now
+    in property <bool> mini: false;
+    in-out property <int> page: 0;
+    callback set-mode(int);
+    callback open-full();
+}
 export global Audio {
     in property <bool> active: false;
     in property <string> title: "";

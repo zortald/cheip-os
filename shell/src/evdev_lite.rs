@@ -10,6 +10,8 @@ use std::os::unix::fs::OpenOptionsExt;
 pub const EV_SYN: u16 = 0x00;
 pub const EV_KEY: u16 = 0x01;
 pub const EV_ABS: u16 = 0x03;
+pub const EV_SW: u16 = 0x05;
+pub const SW_LID: u16 = 0x00;
 pub const EV_FF: u16 = 0x15;
 pub const ABS_MT_SLOT: u16 = 0x2f;
 pub const ABS_MT_POSITION_Y: u16 = 0x36;
@@ -89,6 +91,17 @@ impl Device {
 
     pub fn has_key(&self, code: u16) -> bool {
         Self::has(&self.bits(EV_KEY), code)
+    }
+
+    /// The lid switch now (true: closed), None when this device has none
+    pub fn lid(&self) -> Option<bool> {
+        if !Self::has(&self.bits(EV_SW), SW_LID) {
+            return None;
+        }
+        let mut buf = [0u8; 8];
+        // EVIOCGSW(len)
+        let n = unsafe { libc::ioctl(self.file.as_raw_fd(), ioc(2, 0x1b, buf.len()) as _, buf.as_mut_ptr()) };
+        (n >= 0).then(|| Self::has(&buf, SW_LID))
     }
 
     pub fn has_rumble(&self) -> bool {

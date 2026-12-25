@@ -751,6 +751,7 @@ fn build(ui: &AppWindow, st: &State, page: &str) -> (String, Vec<SRow>) {
             },
             note("Makes everything on the screen smaller or larger"),
             val("", "Screen timeout", "Turn the screen off after a while"),
+            if ui.global::<crate::Cover>().get_available() { val("", "Outer screen", "Mini, full or off when the phone is closed") } else { note("") },
             val("", "Frame rate", "Dynamic, 30 or 60 fps (more on faster screens)"),
             val("opt:gridcols", "Home grid", &opt(st, "gridcols")),
             val("opt:iconsize", "Icon size", &opt(st, "iconsize")),
@@ -1139,7 +1140,7 @@ const CUSTOM_INDEX: [(&str, &str, &str); 10] = [
     ("android", "Android apps", "waydroid android apk"),
     ("update", "System update", "ota version update upgrade"),
     ("style", "Wallpaper & home", "labels names widget home theme dark light colors colour icons wallpaper grid background"),
-    ("display", "Display & touch", "brightness adaptive screen timeout navigation buttons gestures hardware keys sleep rotate rotation night frame rate fps refresh hz smooth"),
+    ("display", "Display & touch", "brightness adaptive screen timeout navigation buttons gestures hardware keys sleep rotate rotation night frame rate fps refresh hz smooth outer cover screen fold"),
     ("datetime", "Date & time", "clock time zone date hour"),
     ("keyboard", "Keyboard", "typing vibration popup keys input"),
 ];

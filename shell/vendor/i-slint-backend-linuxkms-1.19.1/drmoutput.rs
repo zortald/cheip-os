@@ -250,6 +250,56 @@ impl DrmOutput {
         })
     }
 
+    /// Cheip OS: the phone's other built-in panel, on a CRTC of its own. Never
+    /// the CRTC in use: taking it away from a live panel resets some SoCs
+    #[cfg(feature = "gbm")]
+    pub fn second(&self) -> Option<Self> {
+        use drm::control::connector::Interface;
+        let resources = self.drm_device.resource_handles().ok()?;
+        let connector = resources
+            .connectors()
+            .iter()
+            .filter(|h| **h != self.connector.handle())
+            .filter_map(|h| self.drm_device.get_connector(*h, false).ok())
+            .find(|c| {
+                matches!(c.interface(), Interface::DSI | Interface::EmbeddedDisplayPort | Interface::DPI)
+                    && c.state() == drm::control::connector::State::Connected
+                    && !c.modes().is_empty()
+            })?;
+        let mode = select_default_mode(connector.modes(), None)?;
+        let crtc = connector
+            .encoders()
+            .iter()
+            .filter_map(|h| self.drm_device.get_encoder(*h).ok())
+            .flat_map(|e| resources.filter_crtcs(e.possible_crtcs()))
+            .find(|c| *c != self.crtc)?;
+        Some(Self {
+            drm_device: self.drm_device.clone(),
+            connector,
+            mode,
+            crtc,
+            last_buffer: Cell::default(),
+            page_flip_state: Default::default(),
+            #[cfg(skia_wgpu_30)]
+            fenced_flips: Default::default(),
+        })
+    }
+
+    /// Cheip OS: panel off, its CRTC free; the next frame turns it on again
+    #[cfg(feature = "gbm")]
+    pub fn turn_off(&self) {
+        if matches!(*self.page_flip_state.borrow(), PageFlipState::NoFrameBufferPosted) {
+            return;
+        }
+        self.wait_for_page_flip();
+        if let Err(e) = self.drm_device.set_crtc(self.crtc, None, (0, 0), &[], None) {
+            eprintln!("Error turning a panel off: {e}");
+            return;
+        }
+        *self.page_flip_state.borrow_mut() = PageFlipState::NoFrameBufferPosted;
+        self.last_buffer.take();
+    }
+
     /// Posts `framebuffer_handle` and keeps `front_buffer` alive until the flip completes.
     /// Use this when the buffer is allocated per frame;
     /// see [`Self::present_framebuffer`] when the caller owns a persistent buffer ring.

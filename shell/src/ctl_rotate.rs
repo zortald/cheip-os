@@ -257,6 +257,19 @@ fn turn(ui: &AppWindow, deg: u32) {
     eprintln!("rotate: screen at {deg}°");
 }
 
+/// A foldable's outer screen sits one way only: turned to it, and the sensor
+/// waits until the phone opens (None)
+static HELD: AtomicBool = AtomicBool::new(false);
+
+pub fn hold(ui: &AppWindow, deg: Option<u32>) {
+    HELD.store(deg.is_some(), Ordering::Relaxed);
+    let deg = deg.unwrap_or(0);
+    NOW.with(|n| n.set(deg));
+    #[cfg(feature = "device")]
+    i_slint_backend_linuxkms::set_runtime_rotation(deg);
+    ui.global::<Shell>().set_landscape(deg == 90 || deg == 270);
+}
+
 /// Everything turns with auto-rotate on: apps, home, shade and the lock
 /// screen (tablets live on their side). Detox stays upright
 fn allowed(ui: &AppWindow) -> bool {
@@ -271,6 +284,9 @@ static MANUAL: AtomicU32 = AtomicU32::new(u32::MAX);
 
 /// Called often on the UI thread: follow the sensor when allowed
 fn tick() {
+    if HELD.load(Ordering::Relaxed) {
+        return;
+    }
     let Some(ui) = ui_handle() else { return };
     let on = ui.global::<Sys>().get_auto_rotate();
     SCREEN_ON.store(!ui.global::<Shell>().get_screen_off(), Ordering::Relaxed);
